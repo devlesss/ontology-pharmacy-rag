@@ -1,0 +1,13 @@
+streamlit>=1.32.0
+chromadb>=0.4.22
+kuzu>=0.3.2
+langchain>=0.1.0
+langchain-community>=0.0.20
+langchain-ollama>=0.1.0
+langchain-chroma>=0.1.0
+langchain-text-splitters>=0.0.1
+ollama>=0.1.0
+pandas>=2.0.0
+pyvis>=0.3.2
+python-dotenv>=1.0.0
+requests>=2.31.0

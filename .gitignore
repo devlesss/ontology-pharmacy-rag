@@ -1,0 +1,25 @@
+# 환경 설정
+.env
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# DB 저장소 (로컬 생성)
+chroma_db/
+kuzu_db
+kuzu_db/
+
+# 비공개 문서
+docs_private/
+
+# Claude Code
+.claude/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
